@@ -1,0 +1,379 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículo-Blog">
+    <title>Meu Currículo</title>
+
+<style>
+
+
+    /* Configurações gerais */
+    body {
+        background-color: #dff3ff;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        color: #526b80;
+        margin: 20px;
+        text-align: center;
+    }
+
+    /* Título principal */
+    h1 {
+        color: #5686aa;
+        font-size: 36px;
+        font-style: italic;
+        text-shadow: 2px 2px 4px #b5d9ed;
+    }
+
+    h1:hover {
+        color: #376d91;
+        transition: 0.3s;
+    }
+
+    /* Subtítulos */
+    h2 {
+        color: #6b9cbd;
+        font-size: 25px;
+        text-shadow: 1px 1px 3px #d0e8f7;
+    }
+
+    /* Menu de navegação */
+    nav {
+        background-color: #c3e5f7;
+        padding: 15px;
+        border-radius: 15px;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        box-shadow: 0px 4px 10px #b5d9ed;
+    }
+
+    nav a {
+        display: inline-block;
+        color: #527d9c;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    /* Efeito ao passar o mouse */
+    nav a:hover {
+        background-color: #8fc5e4;
+        color: white;
+        transform: translate(0px, -4px);
+        box-shadow: 0px 3px 6px #8bbbd8;
+    }
+
+    nav a:first-child {
+        background-color: #d8effb;
+    }
+
+    nav a:focus {
+        outline: 2px solid #5686aa;
+    }
+
+    /* Imagens */
+    img {
+        border-radius: 12px;
+        margin: 5px;
+        transition: 0.3s;
+        box-shadow: 0px 3px 8px #b5d9ed;
+    }
+
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 5px 12px #8bbbd8;
+    }
+
+    /* Linha divisória */
+    hr {
+        border: 1px solid #b5d9ed;
+    }
+
+    /* Conteúdo principal */
+    main {
+        background-color: #f5fbff;
+        padding: 25px;
+        border-radius: 20px;
+        margin: 20px;
+        box-shadow: 0px 5px 15px #c0dceb;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Organização das informações */
+    .informacoes {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        background-color: #edf8fe;
+        padding: 15px;
+        border-radius: 15px;
+        box-shadow: 0px 3px 8px #c8e2f1;
+    }
+
+    .informacoes p {
+        font-size: 17px;
+        line-height: 1.7;
+        margin: 5px;
+    }
+
+    /* Listas */
+    ul {
+        display: inline-block;
+        text-align: left;
+        line-height: 1.9;
+        padding-left: 25px;
+    }
+
+    li {
+        font-size: 17px;
+        padding: 3px;
+    }
+
+    li:nth-child(even) {
+        color: #426d8b;
+    }
+
+    li:hover {
+        color: #5686aa;
+    }
+
+    /* Formulário */
+    .formulario {
+        background-color: #eaf7ff;
+        width: 90%;
+        max-width: 600px;
+        padding: 25px;
+        margin-top: 25px;
+        border-radius: 20px;
+        text-align: left;
+        box-shadow: 0px 4px 12px #b5d9ed;
+    }
+
+    .formulario h2 {
+        text-align: center;
+    }
+
+    .formulario p {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .campo {
+        margin-bottom: 18px;
+    }
+
+    .campo label {
+        display: block;
+        margin-bottom: 7px;
+        font-weight: bold;
+        color: #5686aa;
+    }
+
+    .campo input,
+    .campo textarea,
+    .campo select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #b5d9ed;
+        border-radius: 10px;
+        background-color: #f8fcff;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        color: #526b80;
+        box-sizing: border-box;
+        box-shadow: 0px 2px 4px #d0e8f7;
+    }
+
+    .campo input:focus,
+    .campo textarea:focus,
+    .campo select:focus {
+        outline: none;
+        border: 2px solid #8fc5e4;
+        background-color: white;
+    }
+
+    .campo textarea {
+        resize: vertical;
+    }
+
+    /* Botão */
+    button {
+        background-color: #8fc5e4;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 12px;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        display: block;
+        margin: auto;
+        transition: 0.3s;
+        box-shadow: 0px 3px 8px #b5d9ed;
+    }
+
+    button:hover {
+        background-color: #5686aa;
+        transform: translateY(-2px);
+        box-shadow: 0px 5px 10px #8bbbd8;
+    }
+
+    /* Rodapé */
+    footer {
+        color: #7195ad;
+        font-size: 14px;
+        padding: 15px;
+        display: block;
+        text-shadow: 1px 1px 2px #c0dceb;
+    }
+
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Meu Currículo</h1>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="planos.html">Planos</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <img src="hppysnoop.jpg" alt="cute" width="150">
+
+        <h2>Informações pessoais</h2>
+
+        <div class="informacoes">
+            <p><strong>Nome completo:</strong> Heloísa Fioco</p>
+            <p><strong>E-mail:</strong> fiocoheloisa@gmail.com</p>
+            <p><strong>Cidade:</strong> Porto Ferreira</p>
+        </div>
+
+        <h2>Formação escolar</h2>
+
+        <ul>
+            <li>SESI-SP CE-334 (2°ano EM- em andamento)</li>
+        </ul>
+
+        <h2>Cursos</h2>
+
+        <ul>
+            <li>SENAI- Curso Assistente Técnico de Vendas (Finalizado)</li>
+            <li>SENAI- Curso Técnico Multimídia (em andamento)</li>
+            <li>Curso de Inglês- Wizard (em andamento)</li>
+        </ul>
+
+        <h2>Habilidades</h2>
+
+        <ul>
+            <li>Facilidade no aprendizado;</li>
+            <li>Inglês (intermediário);</li>
+            <li>Proatividade;</li>
+        </ul>
+
+        <h2>Experiências</h2>
+
+        <p>Jovem Aprendiz de Multimídia MarGirius- Setor de Recrutamento e Seleção.</p>
+
+        <img src="mgsnoop.jpg" alt="Esportes" width="150">
+
+        <h2>Objetivo profissional</h2>
+
+        <p>Biomedicina Estética ou Criminal.</p>
+
+        <!-- Formulário para novos currículos
+        <section class="formulario">
+
+            <h2>Compartilhe seu currículo ♡</h2>
+
+            <p>Preencha os campos abaixo e apresente um pouquinho da sua trajetória!</p>
+
+            <form>
+
+                <div class="campo">
+                    <label for="nome">Nome completo:</label>
+                    <input type="text" id="nome" name="nome"
+                    placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cidade">Cidade:</label>
+                    <input type="text" id="cidade" name="cidade"
+                    placeholder="Sua cidade">
+                </div>
+
+                <div class="campo">
+                    <label for="escolaridade">Formação escolar:</label>
+                    <input type="text" id="escolaridade" name="escolaridade"
+                    placeholder="Ex: Ensino Médio">
+                </div>
+
+                <div class="campo">
+                    <label for="cursos">Cursos realizados:</label>
+                    <textarea id="cursos" name="cursos" rows="3"
+                    placeholder="Conte quais cursos você realizou"></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="habilidades">Habilidades:</label>
+                    <textarea id="habilidades" name="habilidades" rows="3"
+                    placeholder="Escreva suas principais habilidades"></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="experiencias">Experiências profissionais:</label>
+                    <textarea id="experiencias" name="experiencias" rows="4"
+                    placeholder="Conte suas experiências profissionais"></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="objetivo">Objetivo profissional:</label>
+                    <textarea id="objetivo" name="objetivo" rows="3"
+                    placeholder="Qual é o seu objetivo profissional?"></textarea>
+                </div>
+
+                <button type="submit">Enviar currículo ♡</button>
+
+            </form>
+        -->
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Blog criado por Helô Fioco <3 - 2026</p>
+    </footer>
+
+</body>
+</html>

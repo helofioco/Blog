@@ -1,0 +1,211 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Planos-Blog">
+    <title>Meus Planos</title>
+
+<style>
+
+
+    /* Configurações gerais */
+    body {
+        background-color: #dff3ff;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        color: #526b80;
+        margin: 20px;
+        text-align: center;
+    }
+
+    /* Título principal */
+    h1 {
+        color: #5686aa;
+        font-size: 36px;
+        font-style: italic;
+        text-shadow: 2px 2px 4px #b5d9ed;
+    }
+
+    h1:hover {
+        color: #376d91;
+        transition: 0.3s;
+    }
+
+    /* Subtítulos */
+    h2 {
+        color: #6b9cbd;
+        font-size: 25px;
+        text-shadow: 1px 1px 3px #d0e8f7;
+    }
+
+    /* Menu */
+    nav {
+        background-color: #c3e5f7;
+        padding: 15px;
+        border-radius: 15px;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        box-shadow: 0px 4px 10px #b5d9ed;
+    }
+
+    nav a {
+        display: inline-block;
+        color: #527d9c;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    /* Efeito ao passar o mouse nos links */
+    nav a:hover {
+        background-color: #8fc5e4;
+        color: white;
+        transform: translate(0px, -4px);
+        box-shadow: 0px 3px 6px #8bbbd8;
+    }
+
+    nav a:first-child {
+        background-color: #d8effb;
+    }
+
+    /* Conteúdo principal */
+    main {
+        background-color: #f5fbff;
+        padding: 25px;
+        border-radius: 20px;
+        margin: 20px;
+        text-align: left;
+        display: block;
+        box-shadow: 0px 5px 15px #c0dceb;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    li {
+        font-size: 17px;
+        line-height: 1.8;
+        transition: 0.3s;
+    }
+
+    li:hover {
+        color: #5686aa;
+    }
+
+    /* Imagens */
+    img {
+        border-radius: 12px;
+        margin: 5px;
+        transition: 0.3s;
+        box-shadow: 0px 3px 8px #b5d9ed;
+    }
+
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 5px 12px #8bbbd8;
+    }
+
+    /* Linha divisória */
+    hr {
+        border: 1px solid #b5d9ed;
+    }
+
+    /* Rodapé */
+    footer {
+        color: #7195ad;
+        font-size: 14px;
+        padding: 15px;
+        text-shadow: 1px 1px 2px #c0dceb;
+    }
+
+    /* Animação deslocar */
+    @keyframes deslocar {
+        0% {
+            transform: translateX(-10px);
+        }
+
+        50% {
+            transform: translateX(10px);
+        }
+
+        100% {
+            transform: translateX(-10px);
+        }
+    }
+
+    .animacao-deslocar {
+        animation: deslocar 4s infinite;
+        box-shadow: 0px 5px 12px #b5d9ed;
+    }
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Meus Planos para o Futuro</h1>
+        <p>Meus sonhos e objetivos!❤️</p>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="planos.html">Planos</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <h2>Planos pessoais</h2>
+
+        <ul>
+            <li>Minha principal meta é me casar e ter uma família;</li>
+            <li>Quero muito conhecer vários lugares do mundo com o amor da minha vida.❤️</li>
+        </ul>
+
+        <h2>Planos profissionais</h2>
+
+        <ul>
+            <li>Sonho em ser Biomédica, para seguir ou na área da estética ou criminologia.</li>
+            <li>Caso eu decida seguir para a carreira estética, queria ter a minha própria clínica, com profissionais formados nos melhores cursos estéticos.</li>
+        </ul>
+
+        <h2>Meu maior sonho</h2>
+
+        <p>Meu maior sonho é conhecer Seul e a Suíça.</p>
+
+        <h2>Como pretendo realizar meus objetivos?</h2>
+
+        <p>
+            Pretendo estudar, me dedicar e focar nos meus objetivos,
+            para que, assim, eu consiga alcançá-los.
+            Apesar disso, acredito que não depende apenas de mim,
+            mas sim da vontade de Deus. O que ele quiser para a minha
+            vida, eu irei viver, pois tudo acontece por um propósito.
+        </p>
+
+    </main>
+
+   <img src="churchsnoop.jpg" alt="Snoop" width="250" class="animacao-deslocar">
+
+    <hr>
+
+    <footer>
+        <p>Blog criado por Helô Fioco <3 - 2026</p>
+    </footer>
+
+</body>
+</html>

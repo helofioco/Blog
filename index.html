@@ -1,0 +1,301 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog pessoal">
+    <title>Meu Blog Pessoal</title>
+
+<style>
+
+    /* Configurações gerais */
+    body {
+        background-color: #dff3ff;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        color: #526b80;
+        margin: 20px;
+        text-align: center;
+    }
+
+    /* Galeria de imagens */
+    .galeria {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        margin: 20px auto;
+    }
+
+    .galeria img {
+        border-radius: 12px;
+        width: 85px;
+        height: 85px;
+    }
+
+
+    /* Título principal */
+    h1 {
+        color: #5686aa;
+        font-size: 36px;
+        font-weight: bold;
+        font-style: italic;
+    }
+
+    h1:hover {
+        color: #376d91;
+        transition: 0.3s;
+    }
+
+    /* Subtítulos */
+    h2 {
+        color: #6b9cbd;
+        font-size: 25px;
+    }
+
+    /* Parágrafos */
+    p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    /* Menu de navegação */
+    nav {
+        background-color: #c3e5f7;
+        padding: 15px;
+        border-radius: 15px;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        color: #527d9c;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    /* Efeito ao passar o mouse nos links */
+    nav a:hover {
+        background-color: #8fc5e4;
+        color: white;
+        transform: translate(0px, -4px);
+    }
+    @keyframes mudacor {
+    from {
+        background-color: #dff3ff;
+    }
+
+    to {
+        background-color: #c3e5f7;
+    }
+}
+
+.animacao-cor {
+    animation: mudacor 3s infinite alternate;
+}
+
+    /* Primeiro link do menu */
+    nav a:first-child {
+        background-color: #d8effb;
+    }
+
+    /* Efeito de foco nos links */
+    nav a:focus {
+        outline: 2px solid #5686aa;
+    }
+
+    /* Linha divisória */
+    hr {
+        border: 1px solid #b5d9ed;
+    }
+
+    /* Conteúdo principal */
+    main {
+        background-color: #f5fbff;
+        padding: 25px;
+        border-radius: 20px;
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main img {
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+    img:hover {
+        transform: scale(1.05);
+    }
+
+    /* Organização das informações */
+    .informacoes {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .informacoes p {
+        margin: 5px;
+    }
+
+    /* Destaca os parágrafos alternados */
+    .informacoes p:nth-child(even) {
+        color: #426d8b;
+    }
+
+    /* Frase final */
+    .frase {
+        display: inline-block;
+        background-color: #e2f3fc;
+        padding: 10px 20px;
+        border-radius: 12px;
+    }
+
+    /* Rodapé */
+    footer {
+        color: #7195ad;
+        font-size: 14px;
+        padding: 15px;
+        display: block;
+    }
+    @keyframes mudacor {
+    from {
+        background-color: hsl(184, 35%, 92%);
+    }
+
+    to {
+        background-color: #a9e1ff;
+    }
+}
+
+.animacao-cor {
+    animation: mudacor 2s infinite alternate;
+    padding: 8px;
+    border-radius: 12px;
+}
+/* Sombras suaves que combinam com o tema azul */
+
+/* Galeria */
+.galeria img {
+    box-shadow: 0 4px 10px rgba(82, 125, 156, 0.25);
+}
+
+/* Menu de navegação */
+nav {
+    box-shadow: 0 5px 15px rgba(82, 125, 156, 0.20);
+}
+
+/* Conteúdo principal */
+main {
+    box-shadow: 0 8px 20px rgba(82, 125, 156, 0.22);
+}
+
+/* Imagens do conteúdo principal */
+main img {
+    box-shadow: 0 5px 12px rgba(82, 125, 156, 0.25);
+}
+
+/* Frase destacada */
+.frase {
+    box-shadow: 0 4px 10px rgba(82, 125, 156, 0.18);
+}
+
+/* Sombra no título */
+h1 {
+    text-shadow: 2px 2px 4px rgba(82, 125, 156, 0.20);
+}
+
+/* Sombra mais forte ao passar o mouse */
+.galeria img:hover,
+main img:hover {
+    box-shadow: 0 8px 18px rgba(55, 109, 145, 0.35);
+}
+
+</style>
+</head>
+
+<body>
+
+    <!-- Galeria de imagens -->
+    <div class="galeria">
+        <img src="mscsnoop.jpg" alt="Snoop">
+        <img src="cookingsnoop.jpg" alt="Snoop cozinhando">
+        <img src="icecreamsnoop.jpg" alt="Snoop com sorvete">
+        <img src="laughsnoop.jpg" alt="Snoop sorrindo">
+        <img src="guitarsnoop.jpg" alt="Snoop com guitarra">
+        <img src="pianosnoop.jpg" alt="Snoop com piano">
+        <img src="pizzasnoop.jpg" alt="Snoop com pizza">
+        <img src="snoopicon.jpg" alt="Ícone do Snoop">
+        <img src="paintsnoop.jpg" alt="Snoop pintando">
+        <img src="sleepsnoop.jpg" alt="Snoop dormindo">
+        <img src="snoopsleep.jpg" alt="Snoop descansando">
+        <img src="kissnoop.webp" alt="Snoop">
+        <img src="woodstock.jpg" alt="Woodstock">
+        <img src="samuraisnoops.jpg" alt="Snoop samurai">
+        <img src="birthdatsnoop.jpg" alt="Snoop aniversário">
+        <img src="looksnoop.jpg" alt="Snoop">
+        <img src="starsnoop.jpg" alt="Snoop com estrelas">
+    </div>
+
+    <header>
+    <h1>Meu Blog Pessoal</h1>
+    <p class="animacao-cor">Bem-vindo ao meu cantinho!❤️</p>
+    </header>
+
+    <!-- Menu -->
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="planos.html">Planos</a>
+    </nav>
+
+    <hr>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <h2>Quem sou eu?</h2>
+
+        <img src="snoopsleep.jpg" alt="Minha foto" width="200">
+
+        <div class="informacoes">
+            <p><strong>Nome:</strong> Heloísa Fioco</p>
+            <p><strong>Idade:</strong> 16 anos (24/11/2009)</p>
+            <p><strong>Cidade:</strong> Porto Ferreira</p>
+            <p><strong>Personalidade:</strong> Extrovertida, falante, animada e curiosa.</p>
+            <p><strong>Meus gostos:</strong> Cozinhar, Música e Esportes.</p>
+            <p><strong>Curiosidades:</strong> Meu cantor preferido é o Jorge Vercillo.</p>
+        </div>
+
+        <br>
+
+        <h2>Uma frase que me representa:</h2>
+
+        <p class="frase">
+            Eu <b><u>AMO</u></b> essa música.
+        </p>
+
+        <img src="curiosnoop.jpg" alt="Snoop fofo" width="150">
+
+    </main>
+
+    <hr>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Blog criado por Helô Fioco <3 - 2026</p>
+    </footer>
+
+</body>
+</html>

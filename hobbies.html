@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hobbies-Blog">
+    <title>Meus Hobbies</title>
+
+<style>
+
+    /* Configurações gerais */
+    body {
+        background-color: #dff3ff;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        color: #526b80;
+        margin: 20px;
+        text-align: center;
+    }
+
+    /* Título principal */
+    h1 {
+        color: #5686aa;
+        font-size: 36px;
+        font-style: italic;
+        text-shadow: 2px 2px 4px #b5d9ed;
+    }
+
+    h1:hover {
+        color: #376d91;
+        transition: 0.3s;
+    }
+
+    /* Subtítulos */
+    h2 {
+        color: #6b9cbd;
+        font-size: 25px;
+        text-shadow: 1px 1px 3px #d0e8f7;
+    }
+
+    /* Menu de navegação */
+    nav {
+        background-color: #c3e5f7;
+        padding: 15px;
+        border-radius: 15px;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        box-shadow: 0px 4px 10px #b5d9ed;
+    }
+
+    nav a {
+        display: inline-block;
+        color: #527d9c;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    /* Efeito nos links */
+    nav a:hover {
+        background-color: #8fc5e4;
+        color: white;
+        transform: translate(0px, -4px);
+        box-shadow: 0px 3px 6px #8bbbd8;
+    }
+
+    nav a:first-child {
+        background-color: #d8effb;
+    }
+
+    nav a:focus {
+        outline: 2px solid #5686aa;
+    }
+
+    /* Linha divisória */
+    hr {
+        border: 1px solid #b5d9ed;
+    }
+
+    /* Conteúdo principal */
+    main {
+        background-color: #f5fbff;
+        padding: 25px;
+        border-radius: 20px;
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0px 5px 15px #c0dceb;
+    }
+
+    /* Organização dos hobbies */
+    .hobby {
+        width: 90%;
+        max-width: 800px;
+        padding: 15px;
+        margin: 12px;
+        border-radius: 15px;
+        background-color: #edf8fe;
+        transition: 0.3s;
+        box-shadow: 0px 3px 8px #c8e2f1;
+    }
+
+    .hobby:hover {
+        background-color: #e2f3fc;
+        transform: translateY(-4px);
+        box-shadow: 0px 6px 14px #b5d9ed;
+    }
+
+    /* Parágrafos */
+    p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    /* Listas */
+    ul {
+        display: inline-block;
+        text-align: left;
+        line-height: 1.9;
+        padding-left: 25px;
+    }
+
+    li {
+        font-size: 17px;
+        padding: 3px;
+    }
+
+    li:nth-child(even) {
+        color: #426d8b;
+    }
+
+    li:hover {
+        color: #5686aa;
+    }
+
+    /* Imagens */
+    .imagens {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 15px;
+    }
+
+    /* Rodapé */
+    footer {
+        color: #7195ad;
+        font-size: 14px;
+        padding: 15px;
+        display: block;
+        text-shadow: 1px 1px 2px #c0dceb;
+    }
+
+    img {
+        border-radius: 15px;
+        box-shadow: 0px 3px 8px #b5d9ed;
+        transition: 0.3s;
+    }
+
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 5px 12px #8bbbd8;
+    }
+
+</style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Meus Hobbies</h1>
+        <p>As coisas que gosto de fazer!❤️</p>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="planos.html">Planos</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <!-- Esportes -->
+        <section class="hobby">
+
+            <h2>Esportes</h2>
+
+            <p>
+                Jogo vôlei há 4 anos e represento o time de Porto Ferreira
+                na Categoria sub-18 no campeonato APV e jogo no time
+                Fênix do municipal.
+            </p>
+
+            <ul>
+                <li><b>Posição:</b> Ponteira e Oposta</li>
+            </ul>
+
+            <div class="imagens">
+                <img src="voleisnoop.jpg" alt="Vôlei" width="100">
+            </div>
+
+        </section>
+
+        <!-- Música -->
+        <section class="hobby">
+
+            <h2>Música</h2>
+
+            <p>
+                Amo escutar música, cantar e tocar instrumentos nas horas vagas :)
+            </p>
+
+            <p>
+                O instrumento que eu domino é o teclado e piano,
+                porém gosto muito do violão também.
+            </p>
+
+            <p>
+                Toco teclado na banda da igreja e também canto.
+            </p>
+
+            <div class="imagens">
+                <img src="mscsnoop.jpg" alt="Música" width="140">
+                <img src="singsnoop.jpg" alt="Cantando" width="100">
+                <img src="pianosnoop.jpg" alt="Piano" width="100">
+                <img src="guitarsnoop.jpg" alt="Guitarra" width="100">
+                <img src="churchsnoop.jpg" alt="Igreja" width="150">
+            </div>
+
+        </section>
+
+        <!-- Filmes e séries -->
+        <section class="hobby">
+
+            <h2>Filmes e séries</h2>
+
+            <p>
+                Amo assistir filmes de comédias românticas,
+                desenhos nostálgicos e principalmente filmes da Marvel.
+                Os meus favoritos são:
+            </p>
+
+            <ul>
+                <li>Como perder um homem em 10 dias;</li>
+                <li>10 coisas que odeio em você;</li>
+                <li>Coraline e o Mundo Secreto;</li>
+                <li>Simplesmente Acontece;</li>
+                <li>Doutor Estranho;</li>
+            </ul>
+
+            <div class="imagens">
+                <img src="popcornsnoop.png" alt="Pipoca" width="150">
+            </div>
+
+        </section>
+
+        <!-- Outros hobbies -->
+        <section class="hobby">
+
+            <h2>Outros hobbies</h2>
+
+            <p>
+                Gosto de fazer outras coisas também, como:
+            </p>
+
+            <ul>
+                <li>Ficar com minhas amigas;</li>
+                <li>Jogar com meu irmão e meu namorado;</li>
+                <li>Cozinhar doces;</li>
+            </ul>
+
+            <div class="imagens">
+                <img src="cooksnoop.jpg" alt="Cozinhando" width="150">
+                <img src="friendsnoop.jpg" alt="Amigas" width="150">
+            </div>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Blog criado por Helô Fioco <3 - 2026</p>
+    </footer>
+
+</body>
+</html>

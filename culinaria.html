@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Receitas-Blog">
+    <title>Minhas Receitas</title>
+
+<style>
+
+
+    /* Configurações gerais */
+    body {
+        background-color: #dff3ff;
+        font-family: "Trebuchet MS", Arial, sans-serif;
+        color: #526b80;
+        margin: 20px;
+        text-align: center;
+    }
+
+    /* Cabeçalho */
+    header {
+        position: relative;
+        padding: 15px;
+        overflow: hidden;
+        border-radius: 20px;
+        background-color: #eaf7ff;
+        box-shadow: 0px 4px 12px #c0dceb;
+    }
+
+    h1 {
+        color: #5686aa;
+        font-size: 36px;
+        font-style: italic;
+        text-shadow: 2px 2px 4px #b5d9ed;
+    }
+
+    h1:hover {
+        color: #376d91;
+        transition: 0.3s;
+    }
+
+    h2 {
+        color: #6b9cbd;
+        text-shadow: 1px 1px 3px #d0e8f7;
+    }
+
+    h3 {
+        color: #5686aa;
+    }
+
+    header img {
+        border-radius: 12px;
+        margin: 5px;
+        transition: 0.3s;
+        box-shadow: 0px 3px 8px #b5d9ed;
+    }
+
+    .decoracao {
+        position: absolute;
+        top: 10px;
+        right: 20px;
+        color: #8fc5e4;
+        font-size: 25px;
+        text-shadow: 1px 1px 3px #b5d9ed;
+    }
+
+    /* Menu */
+    nav {
+        background-color: #c3e5f7;
+        padding: 15px;
+        border-radius: 15px;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        position: sticky;
+        box-shadow: 0px 4px 10px #b5d9ed;
+    }
+
+    nav a {
+        display: inline-block;
+        color: #527d9c;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 12px;
+        border-radius: 10px;
+        transition: 0.3s;
+    }
+
+    /* Efeito nos links */
+    nav a:hover {
+        background-color: #8fc5e4;
+        color: white;
+        transform: translate(0px, -4px);
+        box-shadow: 0px 3px 6px #8bbbd8;
+    }
+
+    /* Conteúdo principal */
+    main {
+        background-color: #f5fbff;
+        padding: 25px;
+        border-radius: 20px;
+        margin: 20px;
+        text-align: left;
+        display: block;
+        box-shadow: 0px 5px 15px #c0dceb;
+    }
+
+    /* Cartões das receitas */
+    .receita {
+        background-color: #eaf7ff;
+        padding: 20px;
+        border-radius: 15px;
+        margin-bottom: 25px;
+        position: relative;
+        overflow: auto;
+        box-shadow: 0px 3px 8px #c8e2f1;
+        transition: 0.3s;
+    }
+
+    .receita:hover {
+        transform: translateY(-4px);
+        box-shadow: 0px 6px 14px #b5d9ed;
+        background-color: #e2f3fc;
+    }
+
+    .receita h2 {
+        text-align: center;
+    }
+
+    /* Tabelas */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        background-color: #f5fbff;
+        border-radius: 12px;
+        overflow: hidden;
+        transition: 0.3s;
+        box-shadow: 0px 2px 6px #c8e2f1;
+    }
+
+    table:hover {
+        transform: translateY(-3px);
+        box-shadow: 0px 5px 10px #b5d9ed;
+    }
+
+    th {
+        background-color: #c3e5f7;
+        color: #527d9c;
+        padding: 15px;
+        font-size: 17px;
+        text-shadow: 1px 1px 2px #d5eaf6;
+    }
+
+    td {
+        padding: 15px;
+        border: 1px solid #d5eaf6;
+        vertical-align: top;
+        line-height: 1.8;
+    }
+
+    tr:hover {
+        background-color: #eaf7ff;
+    }
+
+    td ul {
+        padding-left: 20px;
+        margin: 5px;
+    }
+
+    li {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    li:hover {
+        color: #5686aa;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+    hr {
+        border: 1px solid #b5d9ed;
+    }
+
+    /* Rodapé */
+    footer {
+        color: #7195ad;
+        font-size: 14px;
+        padding: 15px;
+        text-shadow: 1px 1px 2px #c0dceb;
+    }
+
+    /* Efeito nas imagens */
+    img:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 5px 12px #8bbbd8;
+    }
+
+
+</style>
+</head>
+
+<body>
+
+    <header>
+
+        <span class="decoracao">♡</span>
+
+        <img src="cookingsnoop.jpg" alt="Snoop cozinhando" width="100">
+        <img src="pizzasnoop.jpg" alt="Snoop com pizza" width="100">
+        <img src="icecreamsnoop.jpg" alt="Snoop com sorvete" width="100">
+
+        <h1>Minha culinária.</h1>
+        <p>Minhas receitas favoritas!❤️</p>
+
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="curriculo.html">Currículo</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="culinaria.html">Culinária</a>
+        <a href="planos.html">Planos</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <!-- Receita 1 -->
+        <section class="receita">
+
+            <h2>Receita 1: Bolo de chocolate</h2>
+
+            <table>
+
+                <tr>
+                    <th>Ingredientes</th>
+                    <th>Modo de preparo</th>
+                </tr>
+
+                <tr>
+                    <td>
+                        <ul>
+                            <li>2 ovos</li>
+                            <li>1 xícara de açúcar</li>
+                            <li>1 xícara de leite</li>
+                            <li>1 xícara de chocolate em pó</li>
+                            <li>2 xícaras de farinha de trigo</li>
+                            <li>1 colher de fermento</li>
+                        </ul>
+                    </td>
+
+                    <td>
+                        Misture os ingredientes, deixando o fermento por último.
+                        Coloque em uma forma untada e asse a 180 °C por cerca
+                        de 35 minutos.
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Receita 2 -->
+        <section class="receita">
+
+            <h2>Receita 2: Salada de frutas</h2>
+
+            <table>
+
+                <tr>
+                    <th>Ingredientes</th>
+                    <th>Modo de preparo</th>
+                </tr>
+
+                <tr>
+                    <td>
+                        <ul>
+                            <li>1 banana</li>
+                            <li>1 maçã</li>
+                            <li>1 fatia de mamão</li>
+                            <li>Suco de uma laranja</li>
+                        </ul>
+                    </td>
+
+                    <td>
+                        Lave e corte as frutas. Coloque em uma tigela,
+                        acrescente o suco de laranja e misture.
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- Receita 3 -->
+        <section class="receita">
+
+            <h2>Receita 3: Sanduíche natural</h2>
+
+            <table>
+
+                <tr>
+                    <th>Ingredientes</th>
+                    <th>Modo de preparo</th>
+                </tr>
+
+                <tr>
+                    <td>
+                        <ul>
+                            <li>2 fatias de pão</li>
+                            <li>Frango desfiado cozido</li>
+                            <li>1 colher de requeijão</li>
+                            <li>Alface e tomate lavados</li>
+                        </ul>
+                    </td>
+
+                    <td>
+                        Misture o frango com o requeijão. Coloque o recheio
+                        no pão e acrescente o alface e o tomate.
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Blog criado por Helô Fioco <3 - 2026</p>
+    </footer>
+
+</body>
+</html>
+
